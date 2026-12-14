@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/benjlinus/mkvxstream-ai-resources/main/mkvxstream-logo.png" width="240" alt="mkvXstream logo">
+</p>
 # 👋 Welcome to mkvXstream
 
 ### Practical Technology. Useful AI. Real-World Learning.
